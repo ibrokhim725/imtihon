@@ -1,0 +1,57 @@
+h1{
+    background-color: rgba(7, 7, 134, 0.425);
+    text-align: center;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+i{
+    color: red;
+}
+.name3{
+    color: green;
+    background-color: white;
+    text-align: left;
+}
+h3{
+    text-align: center;
+    background-color: yellow;
+    color: green;
+}
+.name6{
+    width: 800px;
+}
+button{
+    background-color: rgba(66, 66, 145, 0.589);
+    width: 150px;
+    color: white;
+}
+caption{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+table,
+thead,
+tr,
+td,
+th,
+tbody {
+    border: solid 2px ;
+    border-collapse: collapse;
+}
+table{
+    text-align: center;
+}
+.name9{
+    background-color: black;
+    color: white;
+}
+.name8{
+    background-color: red;
+}
+.name5{
+    background-color: green;
+}
+.name7{
+    background-color: blue;
+}
